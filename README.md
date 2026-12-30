@@ -42,7 +42,7 @@ Team Alum is driven and spearheaded by two passionate young developers who combi
       <sub><b>Sudarshan Sunil Hadmode</b></sub><br />
       <b>Founder & Lead Architect</b><br />
       <p align="left">
-        A 17-year-old Alumni AI Developer and Prompt Engineer working across full-stack development (frontend, backend) and UI/UX design. Sudarshan bridges human-centered design with robust software architecture, transforming conceptual ideas into clean, reliable, and high-impact digital experiences.
+        An Alumni AI Developer and Prompt Engineer working across full-stack development (frontend, backend) and UI/UX design. Sudarshan bridges human-centered design with robust software architecture, transforming conceptual ideas into clean, reliable, and high-impact digital experiences.
       </p>
       <sub>
         <code>Alumni AI Systems</code> • <code>Full Stack</code> • <code>UI/UX Design</code> • <code>Prompt Engineering</code>
@@ -55,7 +55,7 @@ Team Alum is driven and spearheaded by two passionate young developers who combi
       <sub><b>Soham Arvind Takale</b></sub><br />
       <b>Co-Founder & AI Workflows Lead</b><br />
       <p align="left">
-        A 17-year-old Prompt Engineer and AI Brain Maker specialized in structuring intelligent autonomous workflows, web application planning, and data analytics. Soham focuses on algorithmic logic, user-intent modeling, and data-backed product planning to power Team Alum's smart tools.
+        A Prompt Engineer and AI Brain Maker specialized in structuring intelligent autonomous workflows, web application planning, and data analytics. Soham focuses on algorithmic logic, user-intent modeling, and data-backed product planning to power Team Alum's smart tools.
       </p>
       <sub>
         <code>AI Brain Maker</code> • <code>Prompt Systems</code> • <code>Data Analysis</code> • <code>Web Planning</code>
